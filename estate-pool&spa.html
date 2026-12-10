@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estate Pool &amp; Spa Retreat | Sandy Beach Entry Pool in San Marcos, CA</title>
+<meta name="description" content="Rent a private 10 acre estate pool and spa in San Marcos, California. Sandy beach entry, rock waterfalls, swim up bar stools, ocean views. Book by the hour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+<style>
+:root{
+  --sand:#F4EBDC; --sand-2:#E8D7BB; --sand-3:#D4B98F;
+  --deep:#0B3B45; --lagoon:#1E8C93; --aqua:#7FD3CF;
+  --sage:#6F7F5E; --coral:#E06A3F; --coral-d:#C4542C;
+  --ink:#1B2A2E; --muted:#5B6A6C; --white:#fff;
+  --r:22px; --shadow:0 18px 40px -18px rgba(11,59,69,.45);
+  --ease:cubic-bezier(.22,.8,.26,1);
+  --head:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink);background:var(--sand);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:800;color:var(--deep)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lagoon);margin-bottom:.9rem}
+.lead{color:var(--muted);font-size:1.08rem;max-width:56ch}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 12px 24px -12px rgba(224,106,63,.8)}
+.btn-coral:hover{background:var(--coral-d);transform:translateY(-3px);box-shadow:0 18px 30px -12px rgba(224,106,63,.9)}
+.btn-ghost{border:2px solid currentColor}
+.btn-ghost:hover{background:var(--deep);border-color:var(--deep);color:#fff;transform:translateY(-3px)}
+.btn i{transition:transform .35s var(--ease)}
+.btn:hover i.fa-arrow-right,.btn:hover i.fa-arrow-up-right-from-square{transform:translateX(4px)}
+
+/* Header */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:1.1rem 0}
+.nav.solid{background:rgba(244,235,220,.92);backdrop-filter:blur(12px);box-shadow:0 6px 24px -16px rgba(11,59,69,.5);padding:.65rem 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.65rem;font-family:var(--head);font-weight:800;font-size:1.15rem;color:#fff;transition:color .4s}
+.logo-mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--coral);color:#fff;font-size:1.05rem}
+.logo small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;letter-spacing:.08em;opacity:.8}
+.nav.solid .logo{color:var(--deep)}
+.links{display:flex;align-items:center;gap:1.8rem;font-weight:600;color:#fff;transition:color .4s}
+.nav.solid .links{color:var(--deep)}
+.links a:not(.btn){position:relative}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.links a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
+.links .btn{padding:.7rem 1.2rem}
+.burger{display:none;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.18);color:#fff;font-size:1.2rem;backdrop-filter:blur(6px)}
+.nav.solid .burger{background:var(--deep)}
+
+/* HERO with depth: far (photo) / mid (copy) / close (sand ledge + dock) */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;padding:0;isolation:isolate}
+.hero-far{position:absolute;inset:0;z-index:-3;background:var(--deep)}
+.hero-far img{width:100%;height:100%;object-fit:cover;object-position:center;animation:settle 2.2s var(--ease) both}
+@keyframes settle{from{transform:scale(1.08);filter:saturate(.7)}to{transform:scale(1);filter:saturate(1)}}
+.hero-far::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(11,59,69,.55) 0%,rgba(11,59,69,.05) 32%,rgba(11,59,69,.15) 55%,rgba(11,59,69,.78) 100%),
+  linear-gradient(100deg,rgba(11,59,69,.55),transparent 60%)}
+.hero-mid{padding-top:8rem;padding-bottom:3rem}
+.hero-tag{display:inline-flex;align-items:center;gap:.55rem;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.3);padding:.45rem .95rem;border-radius:999px;font-weight:600;font-size:.9rem;margin-bottom:1.3rem}
+.hero h1{font-size:clamp(2.6rem,7.2vw,6rem);font-weight:800;max-width:13ch;text-shadow:0 6px 30px rgba(0,0,0,.25)}
+.hero h1 em{font-style:normal;color:var(--aqua)}
+.hero p.sub{max-width:46ch;font-size:clamp(1rem,1.6vw,1.2rem);margin-top:1.1rem;opacity:.95}
+.hero-close{position:relative;z-index:2}
+.ledge{position:absolute;left:0;right:0;bottom:0;height:120px;z-index:-1}
+.ledge svg{width:100%;height:100%;display:block}
+.dock{background:var(--white);color:var(--ink);border-radius:26px;display:grid;grid-template-columns:repeat(4,1fr) auto;align-items:center;box-shadow:0 30px 50px -22px rgba(11,59,69,.7),0 2px 0 var(--sand-3);margin-bottom:2.2rem;overflow:hidden}
+.dock .cell{padding:1.15rem 1.4rem;border-right:1px solid #EEE3D1;display:flex;gap:.85rem;align-items:center}
+.dock .cell i{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--sand);color:var(--lagoon);font-size:1.05rem}
+.dock .cell b{display:block;font-family:var(--head);font-size:1.25rem;color:var(--deep);line-height:1.1}
+.dock .cell span{font-size:.82rem;color:var(--muted)}
+.dock .cta{padding:.8rem}
+.dock .cta .btn{padding:1.05rem 1.6rem;white-space:nowrap}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* POOL section */
+.pool-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.pool-photo{position:relative}
+.pool-photo .frame{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.pool-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.pool-photo:hover img{transform:scale(1.05)}
+.pool-photo .float{position:absolute;right:-1.2rem;bottom:2rem;background:var(--deep);color:#fff;border-radius:18px;padding:1rem 1.2rem;display:flex;gap:.8rem;align-items:center;box-shadow:var(--shadow);max-width:250px}
+.pool-photo .float i{font-size:1.5rem;color:var(--aqua)}
+.pool-photo .float b{font-family:var(--head);display:block}
+.pool-photo .float small{opacity:.8}
+.pool-photo .base{position:absolute;left:8%;right:8%;bottom:-18px;height:36px;background:var(--sand-2);border-radius:50%;z-index:-1;filter:blur(2px)}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin:2rem 0 1.5rem}
+.spec{background:#fff;border-radius:18px;padding:1.1rem 1.15rem;display:flex;gap:.85rem;align-items:flex-start;border:1px solid #EADCC4;transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.spec:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.spec i{color:var(--coral);font-size:1.15rem;margin-top:.2rem;width:1.3rem;text-align:center}
+.spec b{font-family:var(--head);font-size:1.15rem;color:var(--deep);display:block;line-height:1.15}
+.spec span{font-size:.88rem;color:var(--muted)}
+.note{display:flex;gap:.8rem;background:rgba(30,140,147,.1);border-left:4px solid var(--lagoon);padding:1rem 1.1rem;border-radius:0 14px 14px 0;font-size:.93rem;color:var(--deep)}
+.note i{color:var(--lagoon);margin-top:.25rem}
+
+/* ESTATE bento */
+.estate{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.estate h2{color:#fff}
+.estate .lead{color:rgba(255,255,255,.75)}
+.estate .eyebrow{color:var(--aqua)}
+.estate-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(190px,auto);gap:1rem}
+.tile{border-radius:var(--r);position:relative;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.tile:hover{transform:translateY(-6px);box-shadow:0 26px 40px -20px rgba(0,0,0,.6)}
+.tile.photo{cursor:zoom-in;background:#123f48}
+.tile.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform 1s var(--ease)}
+.tile.photo:hover img{transform:scale(1.07)}
+.tile.photo .cap{position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);color:var(--deep);font-weight:700;font-size:.85rem;padding:.45rem .8rem;border-radius:999px;display:flex;gap:.45rem;align-items:center}
+.tile.photo .zoom{position:absolute;top:1rem;right:1rem;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--deep);display:grid;place-items:center;opacity:0;transform:scale(.7);transition:.35s var(--ease)}
+.tile.photo:hover .zoom{opacity:1;transform:none}
+.tile.info{padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.tile.info i.big{font-size:1.6rem;color:var(--aqua)}
+.tile.info h3{font-size:1.3rem;margin-bottom:.35rem}
+.tile.info p{font-size:.92rem;color:rgba(255,255,255,.75)}
+.tile.sand{background:var(--sand);color:var(--ink);border:0}
+.tile.sand i.big{color:var(--coral)}
+.tile.sand p{color:var(--muted)}
+.tile.sand h3{color:var(--deep)}
+.tile.coral{background:var(--coral);border:0}
+.tile.coral i.big{color:#fff}
+.tile.coral p{color:rgba(255,255,255,.9)}
+.t-a{grid-column:span 2;grid-row:span 2}
+.t-b{grid-column:span 2}
+.t-w2{grid-column:span 2}
+.t-full{grid-column:1/-1;min-height:auto!important}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips span{font-size:.8rem;font-weight:600;padding:.3rem .7rem;border-radius:999px;background:rgba(255,255,255,.12)}
+.tile.sand .chips span{background:#fff;color:var(--deep)}
+
+/* REVIEWS */
+.rev-top{display:grid;grid-template-columns:auto 1fr;gap:clamp(2rem,5vw,4rem);align-items:center;margin-bottom:2.8rem}
+.score{background:#fff;border-radius:28px;padding:1.8rem 2.2rem;text-align:center;box-shadow:var(--shadow);position:relative}
+.score b{font-family:var(--head);font-size:4.2rem;line-height:1;color:var(--deep);display:block}
+.score .stars{color:#F2A93B;margin:.4rem 0;letter-spacing:.15em}
+.score small{color:var(--muted);font-weight:600}
+.occasions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.occasions span{display:inline-flex;gap:.5rem;align-items:center;background:#fff;border:1px solid #EADCC4;padding:.5rem .95rem;border-radius:999px;font-weight:600;font-size:.9rem;color:var(--deep)}
+.occasions i{color:var(--coral)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{background:#fff;border-radius:20px;padding:1.5rem;border:1px solid #EADCC4;display:flex;flex-direction:column;gap:1rem;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.review:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:var(--shadow)}
+.review .q{color:var(--sand-3);font-size:1.5rem}
+.review p{flex:1;font-size:1rem}
+.who{display:flex;align-items:center;gap:.75rem}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-family:var(--head);color:#fff;background:var(--lagoon)}
+.who b{display:block;font-size:.95rem}
+.who small{color:var(--muted);font-size:.8rem}
+.who .s{margin-left:auto;color:#F2A93B;font-size:.75rem}
+
+/* PLAN / BOOK */
+.plan{background:linear-gradient(180deg,var(--sand) 0%,var(--sand-2) 100%)}
+.plan-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.steps{list-style:none;margin:2rem 0;display:grid;gap:1rem}
+.steps li{display:flex;gap:1rem;align-items:flex-start}
+.steps .n{width:38px;height:38px;flex:none;border-radius:12px;background:var(--deep);color:#fff;display:grid;place-items:center;font-family:var(--head);font-weight:800}
+.steps b{display:block;color:var(--deep)}
+.steps span{color:var(--muted);font-size:.93rem}
+.planner{background:#fff;border-radius:28px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:0 40px 60px -30px rgba(11,59,69,.55);position:relative}
+.planner::after{content:"";position:absolute;left:6%;right:6%;bottom:-16px;height:32px;border-radius:50%;background:rgba(11,59,69,.18);filter:blur(10px);z-index:-1}
+.planner h3{font-size:1.5rem;color:var(--deep);margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8rem;margin-bottom:1.3rem}
+.field label{display:block;font-weight:700;font-size:.8rem;color:var(--muted);margin-bottom:.4rem;text-transform:uppercase;letter-spacing:.06em}
+.field input,.field select{width:100%;padding:.8rem .9rem;border-radius:14px;border:1.5px solid #E3D3B8;background:var(--sand);font:inherit;color:var(--ink);transition:border-color .3s,background .3s}
+.field input:focus,.field select:focus{outline:none;border-color:var(--lagoon);background:#fff}
+.stepper{display:flex;align-items:center;justify-content:space-between;border:1.5px solid #E3D3B8;border-radius:14px;background:var(--sand);padding:.3rem}
+.stepper button{width:38px;height:38px;border-radius:10px;background:#fff;color:var(--deep);transition:background .3s,color .3s}
+.stepper button:hover{background:var(--deep);color:#fff}
+.stepper output{font-weight:800;font-family:var(--head);font-size:1.1rem;color:var(--deep)}
+.addons{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.3rem}
+.addon{position:relative}
+.addon input{position:absolute;opacity:0;pointer-events:none}
+.addon label{display:flex;align-items:center;gap:.7rem;padding:.75rem .9rem;border-radius:14px;border:1.5px solid #E3D3B8;cursor:pointer;transition:border-color .3s,background .3s,transform .3s var(--ease);font-weight:600;font-size:.93rem}
+.addon label:hover{transform:translateY(-2px);border-color:var(--lagoon)}
+.addon label i{color:var(--lagoon);width:1.2rem;text-align:center}
+.addon label em{margin-left:auto;font-style:normal;color:var(--muted);font-weight:700;font-size:.85rem}
+.addon label .tick{width:20px;height:20px;border-radius:6px;border:1.5px solid #CDB894;display:grid;place-items:center;font-size:.65rem;color:transparent;flex:none;transition:.25s}
+.addon input:checked+label{border-color:var(--lagoon);background:rgba(30,140,147,.08)}
+.addon input:checked+label .tick{background:var(--lagoon);border-color:var(--lagoon);color:#fff}
+.addon input:focus-visible+label{outline:3px solid var(--coral);outline-offset:2px}
+.total{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.2rem;border-radius:18px;background:var(--deep);color:#fff;margin-bottom:1rem;flex-wrap:wrap}
+.total small{opacity:.75;display:block;font-size:.82rem}
+.total b{font-family:var(--head);font-size:2rem;transition:transform .3s var(--ease)}
+.total b.pop{transform:scale(1.08)}
+.planner .btn{width:100%}
+.fine{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.8rem}
+
+/* GOOD TO KNOW + HOST */
+.know-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(2rem,4vw,3.5rem);align-items:start;margin-top:2.6rem}
+.rules{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.rules::before{content:"";position:absolute;left:-2%;right:-2%;top:50%;height:3px;background:repeating-linear-gradient(90deg,var(--sand-3) 0 14px,transparent 14px 24px);z-index:0}
+.rule{position:relative;z-index:1;background:#fff;border-radius:18px;padding:1.2rem;border:1px solid #EADCC4;display:flex;gap:.9rem}
+.rule i{color:var(--coral);font-size:1.1rem;margin-top:.2rem;width:1.3rem;text-align:center}
+.rule b{display:block;color:var(--deep);margin-bottom:.15rem}
+.rule span{font-size:.9rem;color:var(--muted)}
+.host{background:var(--deep);color:#fff;border-radius:26px;padding:2rem;position:relative;overflow:hidden}
+.host::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(127,211,207,.28),transparent 70%);top:-90px;right:-90px}
+.host-top{display:flex;gap:1rem;align-items:center;margin-bottom:1.3rem;position:relative}
+.host-pic{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--aqua);background:var(--lagoon)}
+.host-top h3{font-size:1.5rem}
+.host-top small{color:var(--aqua);font-weight:600}
+.host ul{list-style:none;display:grid;gap:.7rem;margin-bottom:1.5rem;position:relative}
+.host li{display:flex;gap:.7rem;align-items:center;font-size:.95rem}
+.host li i{color:var(--aqua);width:1.2rem;text-align:center}
+.host .btn-ghost{color:#fff;width:100%}
+.host .btn-ghost:hover{background:#fff;color:var(--deep);border-color:#fff}
+
+/* CTA band */
+.band{position:relative;padding:0 0 clamp(4.5rem,9vw,7rem)}
+.band-in{border-radius:32px;overflow:hidden;position:relative;min-height:360px;display:flex;align-items:center;color:#fff;isolation:isolate}
+.band-in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band-in{background:linear-gradient(120deg,var(--deep) 0%,var(--lagoon) 100%)}
+.band-in::before{content:"";position:absolute;right:-8%;bottom:-40%;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(127,211,207,.35),transparent 65%);z-index:-1}
+.band-in::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;z-index:-1;background:var(--sand-2);clip-path:path('M0,40 C300,10 600,60 900,30 C1100,12 1300,45 1600,25 L1600,70 L0,70 Z')}
+.band-copy{padding:clamp(2rem,5vw,4rem);max-width:620px}
+.band-copy h2{color:#fff;margin-bottom:1rem}
+.band-copy p{opacity:.9;margin-bottom:1.6rem}
+.band-in{justify-content:space-between;gap:2rem;padding-right:clamp(2rem,5vw,4rem)}
+.glance{position:relative;width:min(360px,100%);flex:none;background:#fff;color:var(--ink);border-radius:24px;padding:1.5rem;margin:2.5rem 0 3.2rem;box-shadow:0 34px 40px -24px rgba(0,0,0,.55);transform:rotate(1.5deg);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.glance:hover{transform:rotate(0) translateY(-6px);box-shadow:0 44px 50px -26px rgba(0,0,0,.6)}
+.glance::after{content:"";position:absolute;left:10%;right:10%;bottom:-22px;height:22px;border-radius:50%;background:rgba(11,59,69,.35);filter:blur(10px);z-index:-1}
+.g-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;margin-bottom:1rem;border-bottom:1px dashed #E3D3B8}
+.g-price{font-family:var(--head);font-weight:800;font-size:2rem;color:var(--deep)}
+.g-price small{font-size:.95rem;color:var(--muted);font-weight:600}
+.g-rate{background:var(--sand);padding:.4rem .8rem;border-radius:999px;font-weight:700;color:var(--deep)}
+.g-rate i{color:#F2A93B}.g-rate small{color:var(--muted);font-weight:600}
+.glance ul{list-style:none;display:grid;gap:.85rem}
+.glance li{display:flex;gap:.8rem;align-items:flex-start;font-size:.88rem;color:var(--muted)}
+.glance li i{width:36px;height:36px;flex:none;border-radius:11px;display:grid;place-items:center;background:rgba(30,140,147,.1);color:var(--lagoon)}
+.glance li b{display:block;color:var(--deep);font-size:.95rem}
+@media (max-width:860px){.band-in{flex-direction:column;align-items:stretch;padding-right:0}.glance{margin:0 auto 4rem;width:calc(100% - 4rem);transform:none}}
+
+/* Footer */
+footer{background:#082C33;color:rgba(255,255,255,.75);padding:4rem 0 1.5rem;font-size:.93rem}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:3rem}
+footer .logo{color:#fff;margin-bottom:1rem}
+footer h4{color:#fff;font-family:var(--head);font-size:1.05rem;margin-bottom:1rem}
+footer ul{list-style:none;display:grid;gap:.6rem}
+footer ul a{transition:color .3s,padding .3s}
+footer ul a:hover{color:var(--aqua);padding-left:4px}
+footer li i{color:var(--aqua);width:1.2rem}
+.f-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.4rem;text-align:center;font-size:.85rem}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,30,35,.94);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-width:90vw;max-height:82vh;border-radius:16px;transform:scale(.94);transition:transform .45s var(--ease),opacity .3s}
+.lb.open img{transform:none}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:1.2rem;transition:background .3s}
+.lb button:hover{background:var(--coral)}
+.lb .x{top:1.2rem;right:1.2rem}.lb .pv{left:1.2rem;top:50%;transform:translateY(-50%)}.lb .nx{right:1.2rem;top:50%;transform:translateY(-50%)}
+.lb .count{position:absolute;bottom:1.4rem;color:#fff;font-weight:600}
+
+/* Mobile sticky bar */
+.mbar{display:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .dock{grid-template-columns:repeat(2,1fr)}
+  .dock .cell:nth-child(2){border-right:0}
+  .dock .cell{border-bottom:1px solid #EEE3D1}
+  .dock .cta{grid-column:1/-1}
+  .dock .cta .btn{width:100%}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .links{position:fixed;inset:0 0 0 auto;width:min(320px,85vw);background:var(--deep);color:#fff!important;flex-direction:column;align-items:flex-start;padding:6rem 2rem 2rem;gap:1.4rem;font-size:1.1rem;transform:translateX(100%);transition:transform .5s var(--ease);box-shadow:-20px 0 40px rgba(0,0,0,.3)}
+  .links.open{transform:none}
+  .nav.solid .links{color:#fff}
+  .burger{display:grid;place-items:center;position:relative;z-index:2}
+  .pool-grid,.plan-grid,.know-grid,.rev-top{grid-template-columns:1fr}
+  .pool-photo .frame{aspect-ratio:4/3}
+  .pool-photo .float{right:1rem}
+  .score{justify-self:start}
+}
+@media (max-width:640px){
+  .hero-mid{padding-top:7rem;padding-bottom:2rem}
+  .dock .cell{padding:.9rem 1rem;gap:.65rem}
+  .dock .cell i{width:36px;height:36px;font-size:.9rem}
+  .dock .cell b{font-size:1.05rem}
+  .specs,.addons,.rules{grid-template-columns:1fr}
+  .rules::before{left:28px;right:auto;top:-2%;bottom:-2%;width:3px;height:auto;background:repeating-linear-gradient(180deg,var(--sand-3) 0 14px,transparent 14px 24px)}
+  .row{grid-template-columns:1fr 1fr}
+  .row .field:first-child{grid-column:1/-1}
+  .bento{grid-template-columns:1fr}
+  .t-a,.t-b,.t-w2,.t-full{grid-column:auto;grid-row:auto}
+  .t-a{min-height:320px}
+  .tile.photo{min-height:240px}
+  .reviews{grid-template-columns:1fr}
+  .pool-photo .float{left:.8rem;right:auto;bottom:.8rem;max-width:none;padding:.5rem .95rem .5rem .55rem;border-radius:999px;gap:.55rem;background:rgba(11,59,69,.88);backdrop-filter:blur(6px);box-shadow:0 10px 20px -10px rgba(0,0,0,.5)}
+  .pool-photo .float i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(127,211,207,.18);font-size:.9rem}
+  .pool-photo .float b{font-size:.88rem}
+  .pool-photo .float small{display:none}
+  .bento{grid-auto-rows:auto}
+  .tile.info{flex-direction:row;align-items:center;justify-content:flex-start;gap:1rem;padding:1.15rem 1.2rem;min-height:0}
+  .tile.info i.big{width:52px;height:52px;flex:none;border-radius:16px;display:grid;place-items:center;font-size:1.3rem;background:rgba(255,255,255,.1)}
+  .tile.sand i.big{background:#fff}
+  .tile.coral i.big{background:rgba(255,255,255,.2)}
+  .tile.info h3{font-size:1.15rem;margin-bottom:.2rem}
+  .tile.info p{font-size:.88rem}
+  .tile.info .chips{margin-top:.35rem}
+  .tile:hover{transform:none}
+  .rev-top{gap:1.4rem}
+  .score{justify-self:stretch;display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:1.2rem;text-align:left;padding:1.2rem 1.4rem;border-radius:22px}
+  .score b{font-size:3.2rem;grid-row:span 2}
+  .score .stars{margin:0;align-self:end}
+  .score small{align-self:start}
+  .f-grid{grid-template-columns:1fr}
+  .mbar{display:flex;position:fixed;left:.8rem;right:.8rem;bottom:.8rem;z-index:40;background:#fff;border-radius:20px;padding:.6rem .6rem .6rem 1.1rem;align-items:center;justify-content:space-between;box-shadow:0 16px 40px -10px rgba(11,59,69,.6);transform:translateY(140%);transition:transform .5s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar b{font-family:var(--head);font-size:1.25rem;color:var(--deep)}
+  .mbar small{color:var(--muted);display:block;font-size:.78rem}
+  .mbar .btn{padding:.8rem 1.2rem}
+  footer{padding-bottom:6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Estate Pool home">
+      <span class="logo-mark"><i class="fa-solid fa-water"></i></span>
+      <span>Estate Pool &amp; Spa<small>SAN MARCOS, CA</small></span>
+    </a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#pool">The Pool</a>
+      <a href="#estate">The Estate</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#know">Good to Know</a>
+      <a href="#plan" class="btn btn-coral">Book a Swim</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" aria-label="Welcome">
+  <div class="hero-far">
+    <img src="https://swimply.imgix.net/thumbnails/fEyLQGBHWMOLSPDoRInVooloL8f44IfCzqyUAEDR.jpg?auto=compress,format&w=2000&q=75" alt="Private estate pool with sandy beach entry and rock waterfalls in San Marcos" fetchpriority="high" referrerpolicy="no-referrer">
+  </div>
+
+  <div class="wrap hero-mid">
+    <span class="hero-tag rv"><i class="fa-solid fa-location-dot"></i> San Marcos, California &nbsp;·&nbsp; 10 private acres</span>
+    <h1 class="rv d1">Walk in from the <em>sand.</em> Stay for the view.</h1>
+    <p class="sub rv d2">A gated estate pool with its own beach entry, rock waterfalls, swim up stools and a hot spa, looking out toward the ocean and the Elfin Forest hills. Book it by the hour, all to yourself.</p>
+  </div>
+
+  <div class="hero-close">
+    <div class="ledge" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <defs><linearGradient id="sandg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8D7BB"/><stop offset="1" stop-color="#F4EBDC"/></linearGradient></defs>
+        <path d="M0,58 C240,30 420,74 720,52 C1010,30 1210,70 1440,44 L1440,120 L0,120 Z" fill="url(#sandg)"/>
+        <path d="M0,58 C240,30 420,74 720,52 C1010,30 1210,70 1440,44" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="wrap">
+      <div class="dock rv d3">
+        <div class="cell"><i class="fa-solid fa-tag"></i><div><b>$59 / hr</b><span>Pool rental</span></div></div>
+        <div class="cell"><i class="fa-solid fa-star"></i><div><b>4.9 rating</b><span>92 reviews</span></div></div>
+        <div class="cell"><i class="fa-solid fa-ruler-combined"></i><div><b>25 × 40 ft</b><span>1 to 5 ft deep</span></div></div>
+        <div class="cell"><i class="fa-solid fa-car"></i><div><b>26 cars</b><span>Parking on site</span></div></div>
+        <div class="cta"><a class="btn btn-coral" href="#plan">Plan my swim <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POOL -->
+<section id="pool">
+  <div class="wrap pool-grid">
+    <div class="pool-photo rv">
+      <div class="frame"><img src="https://swimply.imgix.net/thumbnails/hGpWIrVONg0tqqZ88ixYRIb9s2oFmUZIi5HJw6pH.jpg?auto=compress,format&w=1400&q=72" alt="Estate pool and waterfalls" loading="lazy" referrerpolicy="no-referrer"></div>
+      <div class="float"><i class="fa-solid fa-umbrella-beach"></i><div><b>Sandy beach entry</b><small>Wade in like the shore</small></div></div>
+      <div class="base" aria-hidden="true"></div>
+    </div>
+    <div>
+      <span class="eyebrow rv"><i class="fa-solid fa-droplet"></i> The pool</span>
+      <h2 class="rv d1">A backyard that feels like a resort cove.</h2>
+      <p class="lead rv d2">Shallow sand at one end for little ones and lounging, five feet at the other for real swimming. Waterfalls on every side keep the sound of moving water all afternoon.</p>
+      <div class="specs">
+        <div class="spec rv"><i class="fa-solid fa-water"></i><div><b>4 waterfalls</b><span>2 edge falls, 2 rock falls</span></div></div>
+        <div class="spec rv d1"><i class="fa-solid fa-hot-tub-person"></i><div><b>Spa up to 100°F</b><span>Fits about 10 people</span></div></div>
+        <div class="spec rv"><i class="fa-solid fa-champagne-glasses"></i><div><b>4 swim up stools</b><span>Built in pool bar</span></div></div>
+        <div class="spec rv d1"><i class="fa-solid fa-solar-panel"></i><div><b>Solar heated</b><span>20 panels plus the sun</span></div></div>
+        <div class="spec rv"><i class="fa-solid fa-lightbulb"></i><div><b>Night lighting</b><span>Swim into the evening</span></div></div>
+        <div class="spec rv d1"><i class="fa-solid fa-eye-slash"></i><div><b>Fully private</b><span>Gated, away from the house</span></div></div>
+      </div>
+      <div class="note rv"><i class="fa-solid fa-cloud-sun"></i><span><strong>Heads up:</strong> the pool is heated by the sun, so it runs cooler on cloudy or cold days. Want guaranteed warmth? Add the gas heated spa when you book.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTATE BENTO -->
+<section class="estate" id="estate">
+  <div class="wrap">
+    <div class="estate-head">
+      <div>
+        <span class="eyebrow rv"><i class="fa-solid fa-mountain-sun"></i> The estate</span>
+        <h2 class="rv d1">Ten acres. Everything a pool day needs.</h2>
+      </div>
+      <p class="lead rv d2">Shade, games, fire and a private changing suite, all within a few steps of the water. Tap any photo to see it larger.</p>
+    </div>
+
+    <div class="bento">
+      <button class="tile photo t-a rv" data-lb="0" aria-label="Open photo: pool and patio">
+        <img src="https://swimply.imgix.net/thumbnails/DMH1unUnNkZUIyvU2COBkRPwOjBmhtEGgnztAZAw.jpg?auto=compress,format&w=1400&q=72" alt="Pool area at the estate" loading="lazy" referrerpolicy="no-referrer">
+        <span class="zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="cap"><i class="fa-solid fa-camera"></i> The pool deck</span>
+      </button>
+
+      <div class="tile info sand rv d1">
+        <i class="fa-solid fa-binoculars big"></i>
+        <div><h3>Views for miles</h3><p>Ocean, Elfin Forest and the Rancho Santa Fe hills.</p></div>
+      </div>
+
+      <div class="tile info rv d2">
+        <i class="fa-solid fa-fire-burner big"></i>
+        <div><h3>Covered BBQ</h3><p>Large shaded kitchen with a 4 burner grill and 2 burner stovetop.</p></div>
+      </div>
+
+      <button class="tile photo t-b rv" data-lb="1" aria-label="Open photo: estate grounds">
+        <img src="https://swimply.imgix.net/thumbnails/nDcAz4LOAFeH0y8Gw3gSkzqHl5MXC4niBu7DYgmE.jpg?auto=compress,format&w=1200&q=72" alt="Estate grounds around the pool" loading="lazy" referrerpolicy="no-referrer">
+        <span class="zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="cap"><i class="fa-solid fa-camera"></i> Around the water</span>
+      </button>
+
+      <div class="tile info coral rv">
+        <i class="fa-solid fa-fire big"></i>
+        <div><h3>3 wood fire pits</h3><p>Stay after sunset. Bring wood or add a bundle.</p></div>
+      </div>
+
+      <div class="tile info rv d1">
+        <i class="fa-solid fa-baseball big"></i>
+        <div><h3>Lawn games</h3><div class="chips"><span>Bocce</span><span>Horseshoes</span><span>Cornhole</span></div></div>
+      </div>
+
+      <button class="tile photo t-w2 rv d2" data-lb="2" aria-label="Open photo: pool bar to patio">
+        <img src="https://swimply.imgix.net/thumbnails/1787704583596-Home%20pool%20Bar%20to%20patio.jpg?auto=compress,format&w=1200&q=72" alt="View from the pool bar to the patio" loading="lazy" referrerpolicy="no-referrer">
+        <span class="zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="cap"><i class="fa-solid fa-camera"></i> Pool bar to patio</span>
+      </button>
+
+      <div class="tile info sand t-full rv">
+        <i class="fa-solid fa-door-open big"></i>
+        <div><h3>Private guest suite</h3><p>Bedroom, bathroom, shower and changing room, plus a small pool house right beside the water.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div class="score rv">
+        <b>4.9</b>
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <small>92 guest reviews</small>
+      </div>
+      <div>
+        <span class="eyebrow rv"><i class="fa-solid fa-heart"></i> Guest reviews</span>
+        <h2 class="rv d1">Birthdays, family days and lazy afternoons.</h2>
+        <div class="occasions rv d2">
+          <span><i class="fa-solid fa-cake-candles"></i> Birthday parties</span>
+          <span><i class="fa-solid fa-people-roof"></i> Family hangouts</span>
+          <span><i class="fa-solid fa-person-swimming"></i> Swim days</span>
+          <span><i class="fa-solid fa-sun"></i> Get togethers</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews">
+      <article class="review rv"><i class="fa-solid fa-quote-left q"></i><p>The pool is absolutely beautiful and so much fun, making it the perfect spot for our event.</p><div class="who"><span class="av">N</span><div><b>Nicole</b><small>Party</small></div><span class="s"><i class="fa-solid fa-star"></i> 5.0</span></div></article>
+      <article class="review rv d1"><i class="fa-solid fa-quote-left q"></i><p>Beautiful layout, great seating, comfortable changing space, scenic views and nicely sized pool.</p><div class="who"><span class="av" style="background:var(--coral)">V</span><div><b>Victoria</b><small>Family hangout</small></div><span class="s"><i class="fa-solid fa-star"></i> 5.0</span></div></article>
+      <article class="review rv d2"><i class="fa-solid fa-quote-left q"></i><p>Stephen's property was great for my birthday party! There was plenty of parking for all of my friends!!</p><div class="who"><span class="av" style="background:var(--sage)">N</span><div><b>Nikia</b><small>Birthday party</small></div><span class="s"><i class="fa-solid fa-star"></i> 5.0</span></div></article>
+      <article class="review rv"><i class="fa-solid fa-quote-left q"></i><p>Stephen is a great host with a beautiful pool oasis! Would definitely recommend booking!</p><div class="who"><span class="av" style="background:var(--deep)">J</span><div><b>Jocelyn</b><small>Party</small></div><span class="s"><i class="fa-solid fa-star"></i> 5.0</span></div></article>
+      <article class="review rv d1"><i class="fa-solid fa-quote-left q"></i><p>It's an amazing place to spend a family time. Super recommend.</p><div class="who"><span class="av" style="background:var(--coral)">A</span><div><b>Angel</b><small>Family time</small></div><span class="s"><i class="fa-solid fa-star"></i> 5.0</span></div></article>
+      <article class="review rv d2"><i class="fa-solid fa-quote-left q"></i><p>This was our first Swimply experience and it was very enjoyable.</p><div class="who"><span class="av">A</span><div><b>Autumn</b><small>First time guest</small></div><span class="s"><i class="fa-solid fa-star"></i> 5.0</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN / BOOK -->
+<section class="plan" id="plan">
+  <div class="wrap plan-grid">
+    <div>
+      <span class="eyebrow rv"><i class="fa-solid fa-calendar-check"></i> Plan your swim</span>
+      <h2 class="rv d1">See your price, then book in a minute.</h2>
+      <p class="lead rv d2">Pick your hours and extras to get an estimate. You'll finish the booking securely on Swimply.</p>
+      <ol class="steps">
+        <li class="rv"><span class="n">1</span><div><b>Choose a day and hours</b><span>Pool time is $59 per hour.</span></div></li>
+        <li class="rv d1"><span class="n">2</span><div><b>Add the extras you want</b><span>Spa, grill, fire pit, towels or the guest suite.</span></div></li>
+        <li class="rv d2"><span class="n">3</span><div><b>Confirm on Swimply</b><span>Free cancellation up to one day before.</span></div></li>
+      </ol>
+    </div>
+
+    <form class="planner rv d1" id="planner" onsubmit="return false" aria-label="Price estimator">
+      <h3><i class="fa-solid fa-calculator" style="color:var(--coral)"></i> Your estimate</h3>
+      <div class="row">
+        <div class="field"><label for="date">Date</label><input type="date" id="date"></div>
+        <div class="field"><label for="start">Start</label>
+          <select id="start">
+            <option>9:00 AM</option><option>10:00 AM</option><option selected>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+          </select>
+        </div>
+        <div class="field"><label id="hrsL">Hours</label>
+          <div class="stepper" role="group" aria-labelledby="hrsL">
+            <button type="button" id="minus" aria-label="Fewer hours"><i class="fa-solid fa-minus"></i></button>
+            <output id="hrs" aria-live="polite">3</output>
+            <button type="button" id="plus" aria-label="More hours"><i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="field"><label>Extras</label></div>
+      <div class="addons">
+        <div class="addon"><input type="checkbox" id="a1" data-p="40"><label for="a1"><span class="tick"><i class="fa-solid fa-check"></i></span><i class="fa-solid fa-hot-tub-person"></i>Heated spa<em>$40</em></label></div>
+        <div class="addon"><input type="checkbox" id="a2" data-p="30"><label for="a2"><span class="tick"><i class="fa-solid fa-check"></i></span><i class="fa-solid fa-fire-burner"></i>BBQ grill<em>$30</em></label></div>
+        <div class="addon"><input type="checkbox" id="a3" data-p="15"><label for="a3"><span class="tick"><i class="fa-solid fa-check"></i></span><i class="fa-solid fa-fire"></i>Fire pit<em>$15</em></label></div>
+        <div class="addon"><input type="checkbox" id="a4" data-p="9"><label for="a4"><span class="tick"><i class="fa-solid fa-check"></i></span><i class="fa-solid fa-tree"></i>Firewood bundle<em>$9</em></label></div>
+        <div class="addon"><input type="checkbox" id="a5" data-p="15"><label for="a5"><span class="tick"><i class="fa-solid fa-check"></i></span><i class="fa-solid fa-shirt"></i>Towel set<em>$15</em></label></div>
+        <div class="addon"><input type="checkbox" id="a6" data-p="10"><label for="a6"><span class="tick"><i class="fa-solid fa-check"></i></span><i class="fa-solid fa-door-open"></i>Guest suite<em>$10</em></label></div>
+      </div>
+
+      <div class="total">
+        <div><small id="sumline">3 hrs × $59</small><b id="tot">$177</b></div>
+        <div style="text-align:right"><small>Before Swimply</small><small>taxes &amp; fees</small></div>
+      </div>
+      <a class="btn btn-coral" id="bookBtn" href="https://swimply.com/pooldetails/30807" target="_blank" rel="noopener">Check availability on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <p class="fine"><i class="fa-solid fa-shield-halved"></i> Secure checkout on Swimply · Free cancellation up to 1 day before</p>
+    </form>
+  </div>
+</section>
+
+<!-- GOOD TO KNOW + HOST -->
+<section id="know" style="padding-top:clamp(4rem,8vw,6rem)">
+  <div class="wrap">
+    <span class="eyebrow rv"><i class="fa-solid fa-circle-info"></i> Good to know</span>
+    <h2 class="rv d1">A few simple house rules.</h2>
+    <div class="know-grid">
+      <div class="rules">
+        <div class="rule rv"><i class="fa-solid fa-trash-can"></i><div><b>Take your trash</b><span>Free trash bags are provided. Please haul everything away.</span></div></div>
+        <div class="rule rv d1"><i class="fa-solid fa-broom"></i><div><b>Leave it clean</b><span>No items left in the pool. The $75 cleaning fee is waived when the area is left clean.</span></div></div>
+        <div class="rule rv"><i class="fa-solid fa-ban"></i><div><b>No confetti balloons</b><span>Confetti gets into the filters and the sand.</span></div></div>
+        <div class="rule rv d1"><i class="fa-solid fa-paw"></i><div><b>Pets welcome if groomed</b><span>Remove pet hair from the pool, or a $75 fee applies.</span></div></div>
+        <div class="rule rv"><i class="fa-solid fa-restroom"></i><div><b>Restroom inside</b><span>Restroom is in the main home. The guest suite is an optional add on.</span></div></div>
+        <div class="rule rv d1"><i class="fa-solid fa-video"></i><div><b>Camera on site</b><span>A security camera is in view of the pool.</span></div></div>
+      </div>
+
+      <aside class="host rv d2">
+        <div class="host-top">
+          <img class="host-pic" src="https://swimply.imgix.net/thumbnails/1662318792.jpeg?auto=compress,format&w=160&q=70" alt="Stephen, your host" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">
+          <div><h3>Meet Stephen</h3><small><i class="fa-solid fa-circle-check"></i> Verified host</small></div>
+        </div>
+        <ul>
+          <li><i class="fa-solid fa-calendar"></i> Hosting on Swimply since April 2022</li>
+          <li><i class="fa-solid fa-bolt"></i> Usually replies within an hour</li>
+          <li><i class="fa-solid fa-house-user"></i> Home on site to help you check in</li>
+          <li><i class="fa-solid fa-star"></i> 4.9 rating across 92 reviews</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://swimply.com/pooldetails/30807" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i> Message Stephen</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="band">
+  <div class="wrap">
+    <div class="band-in rv">
+      <div class="band-copy">
+        <h2>Your own beach, minus the drive to the coast.</h2>
+        <p>Weekends go quickly in the warm months. Check the calendar and lock in your hours.</p>
+        <a class="btn btn-coral" href="https://swimply.com/pooldetails/30807" target="_blank" rel="noopener">Book on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+      <div class="glance">
+        <div class="g-head"><span class="g-price">$59<small>/hr</small></span><span class="g-rate"><i class="fa-solid fa-star"></i> 4.9 <small>(92)</small></span></div>
+        <ul>
+          <li><i class="fa-solid fa-umbrella-beach"></i><span><b>Sandy beach entry</b>1 to 5 ft deep, 25 × 40 ft</span></li>
+          <li><i class="fa-solid fa-hot-tub-person"></i><span><b>Hot spa add on</b>Heated up to 100°F</span></li>
+          <li><i class="fa-solid fa-rotate-left"></i><span><b>Free cancellation</b>Up to 1 day before</span></li>
+          <li><i class="fa-solid fa-bolt"></i><span><b>Quick replies</b>Host answers within an hour</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><i class="fa-solid fa-water"></i></span><span>Estate Pool &amp; Spa<small>SAN MARCOS, CA</small></span></a>
+        <p>A private 10 acre estate pool with sandy beach entry, waterfalls and a hot spa, rented by the hour.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#pool">The Pool</a></li><li><a href="#estate">The Estate</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#know">Good to Know</a></li></ul>
+      </div>
+      <div>
+        <h4>Book</h4>
+        <ul><li><a href="#plan">Price estimate</a></li><li><a href="https://swimply.com/pooldetails/30807" target="_blank" rel="noopener">Check availability</a></li><li><a href="https://swimply.com/pooldetails/30807" target="_blank" rel="noopener">Message the host</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> San Marcos, California</li>
+          <li><i class="fa-solid fa-clock"></i> Replies within an hour</li>
+          <li><i class="fa-solid fa-car"></i> Parking for 26 cars</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">© <span id="yr"></span> Estate Pool &amp; Spa Retreat. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Mobile sticky bar -->
+<div class="mbar" id="mbar">
+  <div><b>$59/hr</b><small><i class="fa-solid fa-star" style="color:#F2A93B"></i> 4.9 · 92 reviews</small></div>
+  <a href="#plan" class="btn btn-coral">Book a swim</a>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" id="lbx" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="pv" id="lbp" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lbimg" alt="">
+  <button class="nx" id="lbn" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+  <span class="count" id="lbc"></span>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  $('#yr').textContent = new Date().getFullYear();
+
+  // Header state + mobile bar
+  const nav = $('#nav'), mbar = $('#mbar'), plan = $('#plan');
+  const onScroll = () => {
+    nav.classList.toggle('solid', scrollY > 60);
+    const pr = plan.getBoundingClientRect();
+    const inPlan = pr.top < innerHeight && pr.bottom > 0;
+    mbar.classList.toggle('show', scrollY > innerHeight * 0.7 && !inPlan);
+  };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Burger
+  const burger = $('#burger'), links = $('#links');
+  const setMenu = open => {
+    links.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  };
+  burger.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold:.14, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // Estimator
+  const RATE = 59; let hrs = 3;
+  const hrsEl = $('#hrs'), tot = $('#tot'), sum = $('#sumline'), date = $('#date');
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  date.min = today.toISOString().split('T')[0];
+  const calc = () => {
+    let extras = 0, n = 0;
+    document.querySelectorAll('.addon input:checked').forEach(c => { extras += +c.dataset.p; n++; });
+    const total = hrs * RATE + extras;
+    hrsEl.textContent = hrs;
+    sum.textContent = `${hrs} hr${hrs>1?'s':''} × $${RATE}` + (n ? ` + ${n} extra${n>1?'s':''}` : '');
+    tot.textContent = '$' + total.toLocaleString();
+    tot.classList.add('pop'); setTimeout(() => tot.classList.remove('pop'), 220);
+  };
+  $('#minus').addEventListener('click', () => { if (hrs > 1) { hrs--; calc(); } });
+  $('#plus').addEventListener('click', () => { if (hrs < 12) { hrs++; calc(); } });
+  document.querySelectorAll('.addon input').forEach(c => c.addEventListener('change', calc));
+  calc();
+
+  // Lightbox
+  const tiles = [...document.querySelectorAll('[data-lb]')];
+  const srcs = tiles.map(t => ({src: t.querySelector('img').src.replace(/w=\d+/, 'w=2000'), alt: t.querySelector('img').alt}));
+  const lb = $('#lb'), img = $('#lbimg'), cnt = $('#lbc'); let i = 0, last = null;
+  const show = k => { i = (k + srcs.length) % srcs.length; img.src = srcs[i].src; img.alt = srcs[i].alt; cnt.textContent = `${i+1} / ${srcs.length}`; };
+  const open = k => { last = document.activeElement; show(k); lb.classList.add('open'); document.body.style.overflow = 'hidden'; $('#lbx').focus(); };
+  const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; last && last.focus(); };
+  tiles.forEach(t => t.addEventListener('click', () => open(+t.dataset.lb)));
+  $('#lbx').addEventListener('click', close);
+  $('#lbp').addEventListener('click', () => show(i - 1));
+  $('#lbn').addEventListener('click', () => show(i + 1));
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) { if (e.key === 'Escape') setMenu(false); return; }
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+
+  // Graceful image fallback
+  document.querySelectorAll('img').forEach(im => im.addEventListener('error', () => {
+    if (!im.classList.contains('host-pic')) im.style.opacity = 0;
+  }));
+})();
+</script>
+</body>
+</html>
